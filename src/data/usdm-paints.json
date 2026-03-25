@@ -1,0 +1,329 @@
+{
+  "market": "USDM",
+  "generation": "3rd",
+  "sourceUrl": "https://importarchive.com/toyota/4runner/1996-2002",
+  "disclaimer": "Compiled for reference only. Always verify paint codes on your door jamb sticker and with a body shop. Swatches are illustrative. USDM 1996–2002 third-generation 4Runner.",
+  "paints": [
+    {
+      "id": "natural-white-056",
+      "marketingName": "Natural White",
+      "toyotaCode": "056",
+      "paintType": "solid",
+      "yearRanges": [{ "start": 1996, "end": 2002 }]
+    },
+    {
+      "id": "natural-white-on-silver-k82",
+      "marketingName": "Natural White on Silver",
+      "toyotaCode": "K82",
+      "paintType": "metallic",
+      "formula": "056 + 181 = K82",
+      "yearRanges": [{ "start": 1999, "end": 2000 }]
+    },
+    {
+      "id": "natural-white-on-millennium-silver-k72",
+      "marketingName": "Natural White on Millennium Silver",
+      "toyotaCode": "K72",
+      "paintType": "metallic",
+      "formula": "056 + 1C0 = K72",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "golden-on-golden-kf7",
+      "marketingName": "Golden on Golden",
+      "toyotaCode": "KF7",
+      "paintType": "pearl",
+      "formula": "057 + 057 = KF7",
+      "yearRanges": [{ "start": 2002, "end": 2002 }]
+    },
+    {
+      "id": "millennium-silver-1c0",
+      "marketingName": "Millennium Silver",
+      "toyotaCode": "1C0",
+      "paintType": "metallic",
+      "yearRanges": [{ "start": 1999, "end": 2002 }],
+      "notes": "Common late 3rd gen silver."
+    },
+    {
+      "id": "millennium-silver-on-millennium-silver-k73",
+      "marketingName": "Millennium Silver on Millennium Silver",
+      "toyotaCode": "K73",
+      "paintType": "metallic",
+      "formula": "1C0 + 1C0 = K73",
+      "yearRanges": [{ "start": 1999, "end": 2002 }]
+    },
+    {
+      "id": "millennium-silver-on-silver-k85",
+      "marketingName": "Millennium Silver on Silver",
+      "toyotaCode": "K85",
+      "paintType": "metallic",
+      "formula": "1C0 + 181 = K85",
+      "yearRanges": [{ "start": 1999, "end": 2000 }]
+    },
+    {
+      "id": "millennium-silver-on-thunder-cloud-kf8",
+      "marketingName": "Millennium Silver on Thunder Cloud",
+      "toyotaCode": "KF8",
+      "paintType": "metallic",
+      "formula": "1C0 + 1D2 = KF8",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "thunder-cloud-1d2",
+      "marketingName": "Thunder Cloud",
+      "toyotaCode": "1D2",
+      "paintType": "metallic",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "thunder-cloud-on-thunder-cloud-kf9",
+      "marketingName": "Thunder Cloud on Thunder Cloud",
+      "toyotaCode": "KF9",
+      "paintType": "metallic",
+      "formula": "1D2 + 1D2 = KF9",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "thunder-cloud-on-millennium-silver-kg0",
+      "marketingName": "Thunder Cloud on Millennium Silver",
+      "toyotaCode": "KG0",
+      "paintType": "metallic",
+      "formula": "1D2 + 1C0 = KG0",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "lavender-steel-926",
+      "marketingName": "Lavender Steel",
+      "aliases": ["Cool Steel"],
+      "toyotaCode": "926",
+      "paintType": "metallic",
+      "yearRanges": [{ "start": 1996, "end": 1998 }]
+    },
+    {
+      "id": "black-202",
+      "marketingName": "Black",
+      "toyotaCode": "202",
+      "paintType": "solid",
+      "yearRanges": [{ "start": 1996, "end": 2002 }]
+    },
+    {
+      "id": "black-on-topaz-k87",
+      "marketingName": "Black on Topaz",
+      "toyotaCode": "K87",
+      "paintType": "metallic",
+      "formula": "202 + 1A2 = K87",
+      "yearRanges": [{ "start": 1999, "end": 2000 }]
+    },
+    {
+      "id": "black-on-black-ka3",
+      "marketingName": "Black on Black",
+      "toyotaCode": "KA3",
+      "paintType": "solid",
+      "formula": "202 + 202 = KA3",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "black-on-thunder-cloud-kg1",
+      "marketingName": "Black on Thunder Cloud",
+      "toyotaCode": "KG1",
+      "paintType": "metallic",
+      "formula": "202 + 1D2 = KG1",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "desert-dune-1a5",
+      "marketingName": "Desert Dune",
+      "aliases": ["Pearl"],
+      "toyotaCode": "1A5",
+      "paintType": "metallic",
+      "yearRanges": [{ "start": 1996, "end": 2000 }]
+    },
+    {
+      "id": "desert-dune-on-silver-k84",
+      "marketingName": "Desert Dune on Silver",
+      "toyotaCode": "K84",
+      "paintType": "metallic",
+      "formula": "1A5 + 181 = K84",
+      "yearRanges": [{ "start": 1999, "end": 2000 }]
+    },
+    {
+      "id": "dorado-gold-587",
+      "marketingName": "Dorado Gold",
+      "toyotaCode": "587",
+      "paintType": "pearl",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "dorado-gold-on-dorado-gold-kg4",
+      "marketingName": "Dorado Gold on Dorado Gold",
+      "toyotaCode": "KG4",
+      "paintType": "pearl",
+      "formula": "587 + 587 = KG4",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "dorado-gold-on-thunder-cloud-kg5",
+      "marketingName": "Dorado Gold on Thunder Cloud",
+      "toyotaCode": "KG5",
+      "paintType": "metallic",
+      "formula": "587 + 1D2 = KG5",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "autumn-blaze-4p5",
+      "marketingName": "Autumn Blaze",
+      "toyotaCode": "4P5",
+      "paintType": "metallic",
+      "yearRanges": [{ "start": 1999, "end": 1999 }]
+    },
+    {
+      "id": "autumn-blaze-on-topaz-k90",
+      "marketingName": "Autumn Blaze on Topaz",
+      "toyotaCode": "K90",
+      "paintType": "metallic",
+      "formula": "4P5 + 1A2 = K90",
+      "yearRanges": [{ "start": 1999, "end": 1999 }]
+    },
+    {
+      "id": "anthracite-1a1",
+      "marketingName": "Anthracite",
+      "toyotaCode": "1A1",
+      "paintType": "metallic",
+      "yearRanges": [{ "start": 1996, "end": 1998 }]
+    },
+    {
+      "id": "cardinal-red-3h7",
+      "marketingName": "Cardinal Red",
+      "toyotaCode": "3H7",
+      "paintType": "solid",
+      "yearRanges": [{ "start": 1996, "end": 1996 }]
+    },
+    {
+      "id": "sunfire-red-3k4",
+      "marketingName": "Sunfire Red",
+      "toyotaCode": "3K4",
+      "paintType": "pearl",
+      "yearRanges": [{ "start": 1996, "end": 2002 }]
+    },
+    {
+      "id": "radiant-red-3l5",
+      "marketingName": "Radiant Red",
+      "toyotaCode": "3L5",
+      "paintType": "solid",
+      "yearRanges": [{ "start": 1997, "end": 2000 }]
+    },
+    {
+      "id": "sunfire-red-on-topaz-k89",
+      "marketingName": "Sunfire Red on Topaz",
+      "toyotaCode": "K89",
+      "paintType": "metallic",
+      "formula": "3K4 + 1A2 = K89",
+      "yearRanges": [{ "start": 1999, "end": 2000 }]
+    },
+    {
+      "id": "sunfire-red-on-thunder-cloud-kg2",
+      "marketingName": "Sunfire Red on Thunder Cloud",
+      "toyotaCode": "KG2",
+      "paintType": "metallic",
+      "formula": "3K4 + 1D2 = KG2",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "sunfire-red-on-sunfire-red-kh6",
+      "marketingName": "Sunfire Red on Sunfire Red",
+      "toyotaCode": "KH6",
+      "paintType": "pearl",
+      "formula": "3K4 + 3K4 = KH6",
+      "yearRanges": [{ "start": 2002, "end": 2002 }]
+    },
+    {
+      "id": "evergreen-751",
+      "marketingName": "Evergreen",
+      "toyotaCode": "751",
+      "paintType": "pearl",
+      "yearRanges": [{ "start": 1996, "end": 1998 }]
+    },
+    {
+      "id": "imperial-jade-6q7",
+      "marketingName": "Imperial Jade",
+      "toyotaCode": "6Q7",
+      "paintType": "mica",
+      "yearRanges": [{ "start": 1999, "end": 2002 }]
+    },
+    {
+      "id": "imperial-jade-on-imperial-jade-k79",
+      "marketingName": "Imperial Jade on Imperial Jade",
+      "toyotaCode": "K79",
+      "paintType": "mica",
+      "formula": "6Q7 + 6Q7 = K79",
+      "yearRanges": [{ "start": 1999, "end": 2002 }]
+    },
+    {
+      "id": "imperial-jade-on-topaz-k92",
+      "marketingName": "Imperial Jade on Topaz",
+      "toyotaCode": "K92",
+      "paintType": "metallic",
+      "formula": "6Q7 + 1A2 = K92",
+      "yearRanges": [{ "start": 1999, "end": 2000 }]
+    },
+    {
+      "id": "imperial-jade-on-thunder-cloud-kg6",
+      "marketingName": "Imperial Jade on Thunder Cloud",
+      "toyotaCode": "KG6",
+      "paintType": "metallic",
+      "formula": "6Q7 + 1D2 = KG6",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "glacier-768",
+      "marketingName": "Glacier",
+      "toyotaCode": "768",
+      "paintType": "metallic",
+      "yearRanges": [{ "start": 2001, "end": 2001 }]
+    },
+    {
+      "id": "glacier-on-thunder-cloud-kg7",
+      "marketingName": "Glacier on Thunder Cloud",
+      "toyotaCode": "KG7",
+      "paintType": "metallic",
+      "formula": "768 + 1D2 = KG7",
+      "yearRanges": [{ "start": 2001, "end": 2001 }]
+    },
+    {
+      "id": "azure-blue-8l6",
+      "marketingName": "Azure Blue",
+      "toyotaCode": "8L6",
+      "paintType": "pearl",
+      "yearRanges": [{ "start": 1996, "end": 1998 }]
+    },
+    {
+      "id": "horizon-blue-8n1",
+      "marketingName": "Horizon Blue",
+      "toyotaCode": "8N1",
+      "paintType": "metallic",
+      "yearRanges": [{ "start": 1999, "end": 2000 }]
+    },
+    {
+      "id": "stellar-blue-8l7",
+      "marketingName": "Stellar Blue",
+      "toyotaCode": "8L7",
+      "paintType": "pearl",
+      "yearRanges": [{ "start": 1996, "end": 2002 }]
+    },
+    {
+      "id": "stellar-blue-on-thunder-cloud-kg9",
+      "marketingName": "Stellar Blue on Thunder Cloud",
+      "toyotaCode": "KG9",
+      "paintType": "metallic",
+      "formula": "8L7 + 1D2 = KG9",
+      "yearRanges": [{ "start": 2001, "end": 2002 }]
+    },
+    {
+      "id": "stellar-blue-on-stellar-blue-kh7",
+      "marketingName": "Stellar Blue on Stellar Blue",
+      "toyotaCode": "KH7",
+      "paintType": "pearl",
+      "formula": "8L7 + 8L7 = KH7",
+      "yearRanges": [{ "start": 2002, "end": 2002 }]
+    }
+  ]
+}
